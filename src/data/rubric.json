@@ -1,0 +1,94 @@
+[
+  {
+    "id": "1",
+    "criterion_name": "Personal Information",
+    "description": "Student provides basic personal information such as name, class, school, and age.",
+    "keywords": [
+      "name",
+      "class",
+      "school",
+      "age",
+      "years old",
+      "myself"
+    ],
+    "weight": 0.2,
+    "min_words": 10,
+    "max_words": 50
+  },
+  {
+    "id": "2",
+    "criterion_name": "Family Information",
+    "description": "Student talks about family members and relationships.",
+    "keywords": [
+      "father",
+      "mother",
+      "brother",
+      "sister",
+      "parents",
+      "family",
+      "people"
+    ],
+    "weight": 0.15,
+    "min_words": 10,
+    "max_words": 40
+  },
+  {
+    "id": "3",
+    "criterion_name": "Hobbies and Interests",
+    "description": "Student shares hobbies, interests, and activities they enjoy.",
+    "keywords": [
+      "love",
+      "hobby",
+      "play",
+      "playing",
+      "interest"
+    ],
+    "weight": 0.2,
+    "min_words": 10,
+    "max_words": 50
+  },
+  {
+    "id": "4",
+    "criterion_name": "Personal Traits",
+    "description": "Student shares unique facts or characteristics about themselves.",
+    "keywords": [
+      "special",
+      "unique",
+      "know about me",
+      "trait"
+    ],
+    "weight": 0.15,
+    "min_words": 5,
+    "max_words": 40
+  },
+  {
+    "id": "5",
+    "criterion_name": "Academic Interests",
+    "description": "Student discusses favorite subjects or academic goals.",
+    "keywords": [
+      "science",
+      "math",
+      "english",
+      "study",
+      "learn"
+    ],
+    "weight": 0.2,
+    "min_words": 10,
+    "max_words": 50
+  },
+  {
+    "id": "6",
+    "criterion_name": "Communication Structure",
+    "description": "Introduction has clear opening and closing and polite phrases.",
+    "keywords": [
+      "hello",
+      "hi",
+      "thank you",
+      "listening",
+      "everyone"
+    ],
+    "weight": 0.1,
+    "min_words": 5,
+    "max_words": 20
+  }
+]
